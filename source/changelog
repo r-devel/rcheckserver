@@ -1,3 +1,10 @@
+rcheckserver (2.16.71) stable; urgency=high
+
+  * Add libarrow-dev libarrow-acero-dev libarrow-dataset-dev
+    libparquet-dev to depends.
+
+ -- Kurt Hornik <Kurt.Hornik@a1.net>  Tue, 08 Dec 2026 16:30:12 +0100
+
 rcheckserver (2.16.70) stable; urgency=high
 
   * Add libfaiss-dev to depends.
